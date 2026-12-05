@@ -1,0 +1,88 @@
+"""Writes the project strip into index.html (between PROJECTS:START / PROJECTS:END).
+The HTML is the source of truth at runtime: JS only reads these data-* attributes.
+Usage: python3 -I build_projects.py /path/to/site
+"""
+import json, os, sys, html
+from PIL import Image
+
+SITE = sys.argv[1]
+IMG = os.path.join(SITE, 'img')
+
+SECTORS = {'med': 'Medicale e pharma', 'ind': 'Industria', 'auto': 'Automotive', 'fash': 'Fashion e lifestyle'}
+EVENTS = {'ev_stand': 'Stand espositivo', 'ev_showroom': 'Showroom aziendale', 'ev_congress': 'Congresso',
+          'ev_bookfair': 'Fiera del libro', 'ev_boatshow': 'Salone nautico'}
+
+# name, event (key or proper name), sector, gallery [(image, caption-key or None, focus)]
+P = [
+    ('Sarandrea', 'ev_stand', 'fash', [('after', 'g_final', '50% 50%'), ('hero', 'g_three_q', '40% 50%'),
+                                        ('render-front', 'g_render_f', '50% 50%'), ('render-top', 'g_render_t', '50% 50%'),
+                                        ('plan', 'g_plan', '50% 50%'), ('before', 'g_build', '50% 50%')]),
+    ('Bruker', 'Dubai', 'med', [('bruker-dubai', None, '50% 40%')]),
+    ('Alessia & Massimo', 'HOMI Milano', 'fash', [('alessia-massimo', None, '50% 50%'), ('p-alessia-massimo-homi-3-3', None, '40% 50%')]),
+    ('TÜV Rheinland', 'EICMA', 'auto', [('p-tuv-rheinland-eicma', None, '45% 50%')]),
+    ('BD', 'ev_stand', 'med', [('p-bd-04', None, '50% 50%')]),
+    ('Bruker', 'AMCLI', 'med', [('bruker-amcli', None, '50% 50%'), ('p-bruker-1-amcli', None, '50% 50%')]),
+    ('OMET', 'ev_showroom', 'ind', [('omet-showroom', None, '45% 60%')]),
+    ('Qiagen', 'AMCLI', 'med', [('p-qiagen-amcli', None, '40% 50%')]),
+    ('MAD Accessori', 'ev_stand', 'auto', [('p-mad-accessori-07-1', None, '50% 50%')]),
+    ('Relab e SD Biosensor', 'ev_stand', 'med', [('relab-sd', None, '50% 50%')]),
+    ('ELITechGroup', 'ev_stand', 'med', [('p-elitech-02', None, '50% 50%')]),
+    ('UL', 'ev_stand', 'ind', [('p-ul-01', None, '50% 50%')]),
+    ('Eurospital', 'ev_stand', 'med', [('p-eurospital-02', None, '45% 50%')]),
+    ('Southern Wind', 'ev_boatshow', 'fash', [('p-sothern-wind-06', None, '50% 50%')]),
+    ('Merz', 'ev_stand', 'med', [('p-merz-02', None, '50% 50%')]),
+    ('OMET', 'ev_stand', 'ind', [('p-omet-01', None, '50% 50%')]),
+    ('Techdow', 'ev_congress', 'med', [('p-techdow-congressi', None, '50% 50%')]),
+    ('Golden House', 'ev_bookfair', 'fash', [('p-goldean-house-fiera-libro', None, '50% 50%')]),
+    ('TÜV Rheinland', 'ev_stand', 'ind', [('p-tuv-rhienland-02', None, '50% 50%')]),
+    ('LPM', 'ev_stand', 'ind', [('p-lpm-02', None, '40% 50%')]),
+    ('Alex Max', 'ev_stand', 'fash', [('p-alex-max-01', None, '50% 50%')]),
+    ('Relab', 'ev_stand', 'med', [('p-relab-03', None, '50% 50%')]),
+    ('Trust', 'ev_stand', 'ind', [('p-trust-02', None, '50% 50%')]),
+]
+
+def dims(name):
+    with Image.open(os.path.join(IMG, name + '.webp')) as im:
+        return im.size
+
+def variants(img):
+    # smaller versions made by the image pipeline (name-<width>.webp), smallest first
+    return sorted(int(f[len(img) + 1:-5]) for f in os.listdir(IMG)
+                  if f.startswith(img + '-') and f[len(img) + 1:-5].isdigit())
+
+def srcset(img, full_w):
+    ws = variants(img)
+    if not ws: return ''
+    parts = ', '.join(f'img/{img}-{w}.webp {w}w' for w in ws) + f', img/{img}.webp {full_w}w'
+    return f' srcset="{parts}" sizes="(min-width: 60rem) 40vw, 82vw"'
+
+items = []
+for name, ev, sec, gallery in P:
+    g = []
+    for img, cap, focus in gallery:
+        w, h = dims(img)
+        entry = {'s': f'img/{img}.webp', 'w': w, 'h': h}
+        small = variants(img)
+        if small: entry['t'] = f'img/{img}-{small[0]}.webp'   # smallest version, for the lightbox thumbnails
+        if cap: entry['c'] = cap
+        g.append(entry)
+    cover = g[0]
+    event_it = EVENTS.get(ev, ev)
+    r = round(cover['w'] / cover['h'], 4)
+    count = f'<span class="pcard-count" data-n="{len(g)}">{len(g)} foto</span>' if len(g) > 1 else ''
+    items.append(f'''      <li class="pcard" style="--r:{r}">
+        <button type="button" class="pcard-btn" data-name="{html.escape(name)}" data-event="{html.escape(ev)}" data-sector="{sec}"
+          data-gallery='{html.escape(json.dumps(g, separators=(",", ":")), quote=True)}' aria-label="Apri {html.escape(name)}, {html.escape(event_it)}">
+          <span class="pcard-media skeleton"><img src="{cover['s']}"{srcset(gallery[0][0], cover['w'])} width="{cover['w']}" height="{cover['h']}" alt="Stand {html.escape(name)}, {html.escape(event_it)}" style="object-position:{gallery[0][2]}" loading="lazy" decoding="async"></span>
+          <span class="pcard-cap"><strong>{html.escape(name)}</strong>{count}<svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
+          <span class="pcard-meta">{SECTORS[sec]}, {html.escape(event_it)}</span>
+        </button>
+      </li>''')
+
+block = '<!-- PROJECTS:START (generated by build_projects.py) -->\n' + '\n'.join(items) + '\n      <!-- PROJECTS:END -->'
+path = os.path.join(SITE, 'index.html')
+src = open(path, encoding='utf-8').read()
+a = src.index('<!-- PROJECTS:START')
+b = src.index('<!-- PROJECTS:END -->') + len('<!-- PROJECTS:END -->')
+open(path, 'w', encoding='utf-8').write(src[:a] + block + src[b:])
+print(len(P), 'projects,', sum(len(p[3]) for p in P), 'gallery images')

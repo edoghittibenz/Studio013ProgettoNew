@@ -1,0 +1,109 @@
+/* =====================================================================
+   Base: reset, typography, layout primitives, motion utilities
+   ===================================================================== */
+
+*, *::before, *::after { box-sizing: border-box; min-width: 0; }
+[hidden] { display: none !important; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  overflow-x: clip;               /* safety net: nothing may scroll the page sideways */
+  scroll-padding-top: calc(var(--header-h) + var(--space-4));
+}
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: var(--leading-body);
+  letter-spacing: var(--track-body);
+  font-feature-settings: "ss01";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+img, svg, video, canvas { display: block; max-width: 100%; }
+img { height: auto; }
+a { color: inherit; }
+button, input, textarea, select { font: inherit; color: inherit; letter-spacing: inherit; }
+button { cursor: pointer; }
+h1, h2, h3, p, ul, ol, figure, dl, dd { margin: 0; }
+:where(ul[role="list"], ol[role="list"]) { list-style: none; padding: 0; }   /* zero specificity: components set their own padding */
+
+/* one visible focus style everywhere (keyboard only) */
+:focus { outline: none; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: var(--radius-xs); }
+
+.skip {
+  position: fixed; left: var(--space-4); top: var(--space-4); z-index: 100;
+  padding: var(--space-3) var(--space-4); border-radius: var(--radius-sm);
+  background: var(--gray-900); color: var(--white); text-decoration: none;
+  transform: translateY(-200%); transition: transform var(--dur-2) var(--ease-out);
+}
+.skip:focus-visible { transform: none; }
+
+.icon { width: 1.25rem; height: 1.25rem; flex: none; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.icon-sm { width: 1rem; height: 1rem; }
+
+/* ---------- layout primitives ---------- */
+.container { width: min(var(--container), 100% - 2 * var(--gutter) - var(--safe-l) - var(--safe-r)); margin-inline: auto; }
+.section { padding-block: var(--section-y); }
+.section--sunken { background: var(--bg-sunken); }
+.section--dark { background: var(--night-900); color: var(--white); }
+.section-head { display: grid; gap: var(--space-4); margin-bottom: clamp(var(--space-6), 2rem + 2vw, var(--space-8)); }
+@media (min-width: 64rem) {
+  .section-head--split { grid-template-columns: minmax(0, 1fr) minmax(0, 26rem); align-items: end; column-gap: var(--space-8); }
+}
+
+/* ---------- typography ---------- */
+.t-display {
+  font-size: var(--text-display); line-height: 0.98; font-weight: var(--weight-medium);
+  letter-spacing: var(--track-display); text-wrap: balance;
+}
+.t-h2 {
+  font-size: var(--text-2xl); line-height: var(--leading-tight); font-weight: var(--weight-medium);
+  letter-spacing: var(--track-heading); text-wrap: balance;
+}
+.t-h3 {
+  font-size: var(--text-xl); line-height: var(--leading-snug); font-weight: var(--weight-medium);
+  letter-spacing: var(--track-title);
+}
+.t-title { font-size: var(--text-lg); line-height: 1.3; font-weight: var(--weight-medium); letter-spacing: -0.012em; }
+.t-lead { font-size: var(--text-lg); line-height: 1.55; color: var(--text-muted); max-width: var(--measure); text-wrap: pretty; }
+.t-body { color: var(--text-muted); max-width: var(--measure); text-wrap: pretty; }
+.t-small { font-size: var(--text-sm); color: var(--text-muted); }
+.section--dark .t-lead, .section--dark .t-body { color: rgba(255, 255, 255, 0.72); }
+
+/* ---------- scroll reveal (only when JS is running) ---------- */
+.js [data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, var(--space-5), 0);
+  transition: opacity var(--dur-4) var(--ease-out), transform var(--dur-4) var(--ease-out);
+  transition-delay: calc(var(--i, 0) * 70ms);
+}
+.js [data-reveal].is-in { opacity: 1; transform: none; }
+
+/* ---------- skeleton: shimmer moves with transform only (JS-only state) ---------- */
+.skeleton { position: relative; overflow: hidden; background: var(--gray-100); isolation: isolate; }
+.js .skeleton::after {
+  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: linear-gradient(100deg, transparent 20%, rgba(255, 255, 255, 0.55) 50%, transparent 80%);
+  transform: translate3d(-100%, 0, 0);
+  animation: shimmer 1.6s var(--ease-in-out) infinite;
+}
+.js .skeleton.is-loaded::after { animation: none; opacity: 0; }
+/* hidden until decoded, only when JS runs (without JS photos show immediately) */
+.js .skeleton > img { opacity: 0; transition: opacity var(--dur-3) var(--ease-out); }
+.js .skeleton.is-loaded > img { opacity: 1; }
+@keyframes shimmer { to { transform: translate3d(100%, 0, 0); } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .js [data-reveal] { opacity: 1; transform: none; }
+}

@@ -1,0 +1,143 @@
+/* =====================================================================
+   Studio013 design tokens
+   Every value the interface uses comes from here: spacing on a 4/8 px
+   grid, a fluid type scale, neutrals + brand colour, radii, layered
+   shadows, motion curves. Components never hard-code these values.
+   ===================================================================== */
+
+@font-face {
+  font-family: "Geist";
+  src: url("../fonts/geist.woff") format("woff");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+
+  /* ---------- spacing: 4px base, 8px rhythm (1rem = 16px) ---------- */
+  --space-1: 0.25rem;   /*   4 */
+  --space-2: 0.5rem;    /*   8 */
+  --space-3: 0.75rem;   /*  12 */
+  --space-4: 1rem;      /*  16 */
+  --space-5: 1.5rem;    /*  24 */
+  --space-6: 2rem;      /*  32 */
+  --space-7: 3rem;      /*  48 */
+  --space-8: 4rem;      /*  64 */
+  --space-9: 6rem;      /*  96 */
+  --space-10: 8rem;     /* 128 */
+  --space-11: 10rem;    /* 160 */
+
+  /* fluid section rhythm: 64px on phones up to 160px on wide screens */
+  --section-y: clamp(var(--space-8), 4rem + 6vw, var(--space-11));
+  --gutter: clamp(var(--space-5), 1rem + 3vw, var(--space-8));   /* page side padding */
+  /* phones in landscape: keep content clear of the notch / dynamic island */
+  --safe-l: env(safe-area-inset-left, 0px);
+  --safe-r: env(safe-area-inset-right, 0px);
+  --gap: clamp(var(--space-4), 0.5rem + 1.5vw, var(--space-5));  /* grid gaps */
+
+  /* ---------- layout ---------- */
+  --container: 80rem;          /* 1280 content width */
+  --container-wide: 90rem;     /* 1440 for full-bleed media rows */
+  --measure: 38rem;            /* ~65 characters of body text */
+  --header-h: 4.5rem;
+  --dock-h: 4.25rem;           /* mobile thumb bar */
+
+  /* ---------- type ---------- */
+  --font-sans: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --text-xs: 0.8125rem;                                         /* 13 */
+  --text-sm: 0.875rem;                                          /* 14 */
+  --text-base: 1.0625rem;                                       /* 17 */
+  --text-lg: clamp(1.125rem, 1.05rem + 0.3vw, 1.3125rem);       /* 18 → 21 */
+  --text-xl: clamp(1.375rem, 1.2rem + 0.7vw, 1.75rem);          /* 22 → 28 */
+  --text-2xl: clamp(2.125rem, 1.4rem + 2.9vw, 4rem);            /* 34 → 64 */
+  --text-display: clamp(2.625rem, 1.3rem + 3.4vw, 5rem);        /* 42 → 80, sized for the split hero column */
+
+  --leading-tight: 1.02;
+  --leading-snug: 1.2;
+  --leading-body: 1.6;
+
+  --track-display: -0.045em;
+  --track-heading: -0.035em;
+  --track-title: -0.02em;
+  --track-body: -0.006em;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+
+  /* ---------- colour: calibrated neutrals + Studio013 petrol ---------- */
+  --white: #ffffff;
+  --gray-25: #fafaf9;
+  --gray-50: #f4f4f2;      /* sunken surfaces, section bands */
+  --gray-100: #ecedea;
+  --gray-200: #e1e2de;
+  --gray-300: #c9ccc8;
+  --gray-500: #7c8483;
+  --gray-600: #4c5457;     /* secondary text, 7.6:1 on white */
+  --gray-800: #2a3033;
+  --gray-900: #16191b;     /* primary text */
+
+  --teal-50: #e9f4f3;
+  --teal-100: #cfe7e5;
+  --teal-300: #6fc9c4;
+  --teal-500: #23807f;     /* brand, from the logo */
+  --teal-600: #1c6b6a;
+  --teal-700: #155453;
+
+  /* one accent family: the logo's teal, from deep to light */
+  --gradient-accent: linear-gradient(90deg, var(--teal-600) 0%, var(--teal-300) 100%);
+
+  --night-800: #0f2e2f;
+  --night-900: #0a2122;
+
+  --danger: #b3261e;
+
+  /* semantic roles */
+  --bg: var(--white);
+  --bg-sunken: var(--gray-50);
+  --surface: var(--white);
+  --text: var(--gray-900);
+  --text-muted: var(--gray-600);
+  --text-subtle: var(--gray-500);
+  --accent: var(--teal-500);
+  --accent-hover: var(--teal-600);
+  --accent-press: var(--teal-700);
+  --border: rgba(22, 25, 27, 0.08);
+  --border-strong: rgba(22, 25, 27, 0.16);
+  --border-inverse: rgba(255, 255, 255, 0.12);
+  --focus-ring: 0 0 0 3px rgba(35, 128, 127, 0.28);
+
+  /* ---------- radii: nested radius = outer radius − padding ---------- */
+  --radius-xs: 0.375rem;   /*  6 */
+  --radius-sm: 0.625rem;   /* 10 */
+  --radius-md: 0.875rem;   /* 14 */
+  --radius-lg: 1.25rem;    /* 20 */
+  --radius-xl: 1.75rem;    /* 28 */
+  --radius-pill: 999px;
+
+  /* ---------- depth: soft, layered shadows ---------- */
+  --shadow-xs: 0 1px 2px rgba(16, 24, 24, 0.05);
+  --shadow-sm: 0 1px 2px rgba(16, 24, 24, 0.04), 0 2px 6px -2px rgba(16, 24, 24, 0.06);
+  --shadow-md: 0 1px 2px rgba(16, 24, 24, 0.04), 0 6px 12px -4px rgba(16, 24, 24, 0.07), 0 16px 32px -12px rgba(16, 24, 24, 0.10);
+  --shadow-lg: 0 2px 4px rgba(16, 24, 24, 0.04), 0 12px 24px -8px rgba(16, 24, 24, 0.10), 0 40px 80px -24px rgba(16, 24, 24, 0.18);
+
+  /* ---------- motion ---------- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);      /* settles softly: reveals, hovers */
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);  /* symmetric: sheets, toggles */
+  --dur-1: 160ms;
+  --dur-2: 280ms;
+  --dur-3: 500ms;
+  --dur-4: 900ms;
+
+  /* ---------- layers ---------- */
+  --z-header: 60;
+  --z-dock: 70;
+  --z-sheet: 80;
+  --z-cursor: 90;
+  --z-intro: 95;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-1: 1ms; --dur-2: 1ms; --dur-3: 1ms; --dur-4: 1ms; }
+}

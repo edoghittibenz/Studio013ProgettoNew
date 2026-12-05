@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Studio013 — Allestimento stand fieristici chiavi in mano</title>
+<meta name="description" content="Studio013 progetta, produce e monta stand fieristici su misura e chiavi in mano. Vent'anni di esperienza, sede a Vittuone (MI), progetti in Italia e all'estero.">
+<meta property="og:title" content="Studio013 — Stand fieristici chiavi in mano">
+<meta property="og:description" content="Progetto, render 3D, produzione e montaggio in fiera con un unico interlocutore.">
+<meta property="og:image" content="img/hero.webp">
+<meta name="theme-color" content="#0a2122">
+<link rel="icon" type="image/svg+xml" href="img/logo.svg">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="preload" as="font" type="font/woff" href="fonts/geist.woff" crossorigin>
+<link rel="preload" as="image" href="img/hero.webp" imagesrcset="img/hero-800.webp 800w, img/hero-1400.webp 1400w, img/hero.webp 2400w" imagesizes="(min-width: 64rem) 58vw, 100vw" fetchpriority="high">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/sections.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Studio013","description":"Progettazione e allestimento di stand fieristici chiavi in mano","url":"https://studio013.it/","email":"info@studio013.it","telephone":"+39 392 113 8600","vatID":"IT08149930961","address":{"@type":"PostalAddress","streetAddress":"Via Giuseppe di Vittorio 5","postalCode":"20009","addressLocality":"Vittuone","addressRegion":"MI","addressCountry":"IT"},"areaServed":["IT","EU"],"knowsLanguage":["it","en","hr"]}
+</script>
+<script>
+  /* Runs before first paint: enables JS-only states, the intro, and the saved language. */
+  (function () {
+    var d = document.documentElement;
+    d.classList.add('js');
+    try { var l = localStorage.getItem('s013-lang'); if (l && l !== 'it') d.setAttribute('data-lang-pending', l); } catch (e) {}
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches && (window.scrollY || 0) < 10) {
+      d.classList.add('js-intro');
+      setTimeout(function () { if (!window.__introStarted) d.classList.remove('js-intro'); }, 3500);
+    }
+  })();
+</script>
+</head>
+<body>
+
+<!-- Icon set: 24px grid, 1.5px stroke, round caps -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-arrow-ur" viewBox="0 0 24 24"><path d="M7 17 17 7M8.5 7H17v8.5"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5.5 4h2.8l1.6 4.4-2 1.3a10.5 10.5 0 0 0 6.4 6.4l1.3-2 4.4 1.6v2.8A1.5 1.5 0 0 1 18.5 20 15 15 0 0 1 4 5.5 1.5 1.5 0 0 1 5.5 4z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="m4.5 7.5 7.5 5.5 7.5-5.5"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.1-4.2A8.5 8.5 0 1 1 20.5 12z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8.5h16M4 15.5h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
+  <symbol id="i-chev-l" viewBox="0 0 24 24"><path d="m14.5 6-6 6 6 6"/></symbol>
+  <symbol id="i-chev-r" viewBox="0 0 24 24"><path d="m9.5 6 6 6-6 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5.5v13M5.5 12h13"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5.5 12h13"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-drag" viewBox="0 0 24 24"><path d="m8.5 7.5-4.5 4.5 4.5 4.5M15.5 7.5l4.5 4.5-4.5 4.5"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 20.5s-6.5-5.8-6.5-10.5a6.5 6.5 0 0 1 13 0c0 4.7-6.5 10.5-6.5 10.5z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15.5" r="3.5"/><path d="m10.5 13 8.5-8.5M15.5 8l2.5 2.5M17.5 6l1.5 1.5"/></symbol>
+  <symbol id="i-zoom-in" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4.5 4.5M10.5 8v5M8 10.5h5"/></symbol>
+  <symbol id="i-zoom-out" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4.5 4.5M8 10.5h5"/></symbol>
+  <symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 3.5 19.5 7.7v8.6L12 20.5l-7.5-4.2V7.7z"/><path d="M12 12l7.5-4.3M12 12v8.5M12 12 4.5 7.7"/></symbol>
+</svg>
+
+<a class="skip" href="#main" data-i="skip">Vai al contenuto</a>
+
+<div class="cursor" aria-hidden="true"><span><svg class="icon icon-sm"><use href="#i-drag"/></svg><b data-i="cursor">Trascina</b></span></div>
+
+<!-- ================= HEADER (floating capsule on scroll) ================= -->
+<header class="site-header" id="top">
+  <div class="header-bar">
+    <a class="brand" href="#top" data-ia="nav_home" aria-label="Studio013, torna all'inizio">
+      <img src="img/logo.svg" alt="Studio013" width="40" height="40">
+    </a>
+    <nav class="header-nav" aria-label="Principale">
+      <a href="#metodo" data-i="nav_method">Metodo</a>
+      <a href="#progetti" data-i="nav_projects">Progetti</a>
+      <a href="#servizi" data-i="nav_services">Servizi</a>
+      <a href="#studio" data-i="nav_studio">Studio</a>
+    </nav>
+    <div class="seg seg--header" role="group" aria-label="Lingua / Language / Jezik">
+      <button type="button" data-lang="it" aria-pressed="true" lang="it" title="Italiano">IT</button>
+      <button type="button" data-lang="en" aria-pressed="false" lang="en" title="English">EN</button>
+      <button type="button" data-lang="hr" aria-pressed="false" lang="hr" title="Hrvatski">HR</button>
+    </div>
+    <a class="btn btn--primary header-cta" href="#preventivo"><span data-i="cta_quote">Richiedi un preventivo</span><svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ================= HERO ================= -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <h1 id="hero-title" class="t-display hero-title">
+        <span class="line"><span data-i="hero_l1">Il tuo stand,</span></span>
+        <span class="line"><span data-i="hero_l2">progettato e costruito</span></span>
+        <span class="line"><span data-i="hero_l3">da un'unica squadra.</span></span>
+      </h1>
+      <div class="hero-foot">
+        <p class="hero-sub" data-i="hero_sub">Layout, render 3D, produzione e montaggio in fiera. Vent'anni di esperienza nell'allestimento, consegna chiavi in mano in Italia e all'estero.</p>
+        <div class="hero-ctas">
+          <a class="btn btn--primary btn--lg" href="#preventivo"><span data-i="cta_quote">Richiedi un preventivo</span><svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--secondary btn--lg" href="#progetti" data-i="cta_projects">Guarda i progetti</a>
+        </div>
+      </div>
+    </div>
+    <figure class="hero-frame">
+      <div class="hero-mask">
+        <div class="hero-img" style="--focus-sm:32% 50%;--focus-lg:38% 50%">
+          <img src="img/hero.webp" srcset="img/hero-800.webp 800w, img/hero-1400.webp 1400w, img/hero.webp 2400w" sizes="(min-width: 64rem) 58vw, 100vw" data-ialt="hero_alt" alt="Stand Sarandrea realizzato da Studio013: parete con grafiche in bianco e nero, banco reception illuminato e sgabelli" width="2400" height="1800" fetchpriority="high">
+        </div>
+      </div>
+      <svg class="intro-frame" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><rect x="1" y="1" width="98" height="98" pathLength="1"/></svg>
+      <figcaption class="hero-caption badge badge--glass" data-i="hero_caption">Stand Sarandrea</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ================= STATEMENT + FACTS ================= -->
+<section class="section statement" aria-labelledby="statement-title">
+  <div class="container statement-grid">
+    <h2 id="statement-title" class="statement-text" data-i="statement">Un solo interlocutore dal primo schizzo allo smontaggio. Niente passaggi di mano tra progettista, falegnameria e montatori: rispondiamo noi di tutto il risultato.</h2>
+    <dl class="card facts" data-reveal>
+      <div class="fact">
+        <span class="fact-icon"><svg class="icon"><use href="#i-clock"/></svg></span>
+        <div><dt data-i="f1_t">Esperienza</dt><dd data-i="f1_d">Vent'anni nel settore degli allestimenti fieristici e degli eventi.</dd></div>
+      </div>
+      <div class="fact">
+        <span class="fact-icon"><svg class="icon"><use href="#i-key"/></svg></span>
+        <div><dt data-i="f2_t">Formula</dt><dd data-i="f2_d">Chiavi in mano: arrivi in fiera e lo stand è pronto, pulito, acceso.</dd></div>
+      </div>
+      <div class="fact">
+        <span class="fact-icon"><svg class="icon"><use href="#i-pin"/></svg></span>
+        <div><dt data-i="f3_t">Dove</dt><dd data-i="f3_d">Sede a Vittuone (MI), a pochi chilometri da Fiera Milano Rho. Cantieri in Italia e all'estero.</dd></div>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<!-- ================= PROCESS (pinned on desktop) ================= -->
+<section class="process section--sunken" id="metodo" aria-labelledby="process-title">
+  <div class="process-inner container">
+    <div class="process-text">
+      <h2 id="process-title" class="t-h2" data-i="proc_title">Come nasce uno stand</h2>
+      <p class="t-lead process-lead" data-i="proc_lead">Lo stesso progetto Sarandrea, in tre fasi. Prima di costruire, vedi esattamente quello che avrai in fiera.</p>
+      <ol class="steps" role="list">
+        <li class="step is-active"><span class="step-n">1</span><div><h3 class="t-title" data-i="s1_t">Layout e pianta</h3><p data-i="s1_d">Partiamo dagli obiettivi, dai prodotti e dai metri quadri assegnati. Definiamo flussi, reception, deposito ed esposizione.</p></div></li>
+        <li class="step"><span class="step-n">2</span><div><h3 class="t-title" data-i="s2_t">Render 3D</h3><p data-i="s2_d">Il progetto diventa un modello 3D fotorealistico: lo giri, lo guardi da ogni lato e approvi materiali, grafiche e luci prima che parta la produzione.</p></div></li>
+        <li class="step"><span class="step-n">3</span><div><h3 class="t-title" data-i="s3_t">Produzione e montaggio</h3><p data-i="s3_d">Strutture, falegnameria, stampe e illuminazione prodotte e montate dalla nostra squadra, nei tempi dell'ente fiera.</p></div></li>
+      </ol>
+      <div class="process-bar" aria-hidden="true"><span></span></div>
+    </div>
+    <div class="process-media">
+      <figure class="pm pm-1"><div class="pm-inner pm-passe skeleton"><img src="img/plan.webp" srcset="img/plan-800.webp 800w, img/plan-1400.webp 1400w, img/plan.webp 2000w" sizes="(min-width: 64rem) 50vw, 100vw" data-ialt="plan_alt" alt="Pianta tecnica dello stand Sarandrea, 400 per 900 centimetri, con deposito e pedana" width="2000" height="1537" loading="lazy" decoding="async"><figcaption class="pm-cap badge badge--glass" data-i="cap_plan">Pianta esecutiva, 400 × 900 cm</figcaption></div></figure>
+      <figure class="pm pm-2">
+        <div class="pm-inner">
+          <div class="viewer drag-zone skeleton" id="viewer">
+            <img class="viewer-fallback" src="img/render-front.webp" srcset="img/render-front-800.webp 800w, img/render-front-1400.webp 1400w, img/render-front.webp 2000w" sizes="(min-width: 64rem) 50vw, 100vw" data-ialt="render_alt" alt="Render 3D dello stand Sarandrea" width="2000" height="1537" loading="lazy" decoding="async">
+            <p class="viewer-tag badge badge--glass"><svg class="icon icon-sm"><use href="#i-cube"/></svg><span data-i="m_tag">Modello 3D interattivo, trascina per ruotarlo</span></p>
+            <p class="viewer-note badge badge--glass" id="viewer-note" data-i="m_loading">Caricamento del modello…</p>
+            <div class="viewer-ui">
+              <div class="seg seg--glass" role="group" data-ia="m_views" aria-label="Punto di vista">
+                <button type="button" data-view="persp" aria-pressed="true" data-i="m_v1">Prospettiva</button>
+                <button type="button" data-view="front" aria-pressed="false" data-i="m_v2">Frontale</button>
+                <button type="button" data-view="side" aria-pressed="false" data-i="m_v3">Laterale</button>
+                <button type="button" data-view="top" aria-pressed="false" data-i="m_v4">Dall'alto</button>
+              </div>
+              <div class="viewer-zoom">
+                <button type="button" class="icon-btn icon-btn--glass" data-zoom="0.8" data-ia="m_zin" aria-label="Avvicina"><svg class="icon"><use href="#i-plus"/></svg></button>
+                <button type="button" class="icon-btn icon-btn--glass" data-zoom="1.25" data-ia="m_zout" aria-label="Allontana"><svg class="icon"><use href="#i-minus"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </figure>
+      <figure class="pm pm-3"><div class="pm-inner skeleton"><img src="img/hero.webp" srcset="img/hero-800.webp 800w, img/hero-1400.webp 1400w, img/hero.webp 2400w" sizes="(min-width: 64rem) 50vw, 100vw" data-ialt="final_alt" alt="Stand Sarandrea finito in fiera" width="2400" height="1800" loading="lazy" decoding="async"><figcaption class="pm-cap badge badge--glass" data-i="cap_final">Lo stand finito, il giorno dell'apertura</figcaption></div></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BEFORE / AFTER ================= -->
+<section class="section compare" aria-labelledby="compare-title">
+  <div class="container">
+    <div class="section-head section-head--split">
+      <h2 id="compare-title" class="t-h2" data-i="cmp_title">Dal cantiere all'apertura</h2>
+      <p class="t-lead" data-i="cmp_lead">Stessa inquadratura, poche ore di distanza. Trascina per vedere il prima e il dopo.</p>
+    </div>
+    <div class="ba drag-zone" id="ba" data-reveal>
+      <div class="ba-after skeleton"><img src="img/after.webp" srcset="img/after-800.webp 800w, img/after-1400.webp 1400w, img/after.webp 2000w" sizes="(min-width: 80rem) 1100px, 100vw" data-ialt="after_alt" alt="Stand Sarandrea finito e allestito" width="2000" height="1500" loading="lazy" decoding="async" draggable="false"></div>
+      <div class="ba-before"><div class="ba-before-inner"><img src="img/before.webp" srcset="img/before-800.webp 800w, img/before-1400.webp 1400w, img/before.webp 2000w" sizes="(min-width: 80rem) 1100px, 100vw" data-ialt="before_alt" alt="Lo stesso stand durante il montaggio, con pareti grezze e LEDwall in posa" width="2000" height="1500" loading="lazy" decoding="async" draggable="false"></div></div>
+      <div class="ba-handle" aria-hidden="true"><span class="ba-line"></span><span class="ba-knob"><svg class="icon"><use href="#i-drag"/></svg></span></div>
+      <input class="ba-range" type="range" min="0" max="100" value="50" step="0.1" data-ia="ba_label" aria-label="Confronto tra stand in montaggio e stand finito">
+    </div>
+    <div class="cta-band" data-reveal>
+      <p class="t-h3" data-i="cmp_cta_t">Vuoi questo risultato alla tua prossima fiera?</p>
+      <a class="btn btn--primary btn--lg" href="#preventivo"><span data-i="cmp_cta">Parliamo del tuo stand</span><svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BAND: one large photograph as a pause ================= -->
+<section class="band" aria-label="Showroom OMET" data-ia="band_label">
+  <figure class="band-frame">
+    <div class="band-img skeleton"><img src="img/omet-showroom.webp" srcset="img/omet-showroom-800.webp 800w, img/omet-showroom-1200.webp 1200w, img/omet-showroom-1800.webp 1800w, img/omet-showroom.webp 2400w" sizes="(min-width: 90rem) 90rem, 100vw" data-ialt="band_alt" alt="Showroom aziendale OMET: area accoglienza su pedana, isole espositive bianche e rosse e macchine da stampa nel capannone" width="2400" height="1082" loading="lazy" decoding="async"></div>
+    <figcaption class="badge badge--glass band-cap" data-i="band_cap">OMET, showroom aziendale</figcaption>
+  </figure>
+</section>
+
+<!-- ================= PROJECTS (scroll drives a horizontal strip) ================= -->
+<section class="projects section--dark" id="progetti" aria-labelledby="projects-title">
+  <div class="projects-pin">
+    <div class="container projects-head">
+      <div class="projects-heading">
+        <h2 id="projects-title" class="t-h2" data-i="p_title">Progetti</h2>
+        <p class="projects-lead" data-i="p_lead">Fiere, congressi e showroom aziendali, in Italia e all'estero.</p>
+      </div>
+      <div class="projects-tools">
+        <p class="projects-count" aria-live="off"><span id="p-cur">01</span><span class="sep">/</span><span id="p-tot">23</span></p>
+        <button type="button" class="icon-btn icon-btn--dark" data-dir="-1" data-ia="p_prev" aria-label="Progetti precedenti"><svg class="icon"><use href="#i-chev-l"/></svg></button>
+        <button type="button" class="icon-btn icon-btn--dark" data-dir="1" data-ia="p_next" aria-label="Progetti successivi"><svg class="icon"><use href="#i-chev-r"/></svg></button>
+      </div>
+    </div>
+    <div class="container">
+      <div class="p-filters" role="group" data-ia="p_filter" aria-label="Filtra per settore">
+        <button type="button" class="chip" data-filter="all" aria-pressed="true"><span data-i="p_all">Tutti</span><b></b></button>
+        <button type="button" class="chip" data-filter="med" aria-pressed="false"><span data-i="sec_med">Medicale e pharma</span><b></b></button>
+        <button type="button" class="chip" data-filter="ind" aria-pressed="false"><span data-i="sec_ind">Industria</span><b></b></button>
+        <button type="button" class="chip" data-filter="fash" aria-pressed="false"><span data-i="sec_fash">Fashion e lifestyle</span><b></b></button>
+        <button type="button" class="chip" data-filter="auto" aria-pressed="false"><span data-i="sec_auto">Automotive</span><b></b></button>
+      </div>
+    </div>
+    <div class="track-wrap">
+      <ul class="track" id="track" role="list" tabindex="0" data-ia="p_track" aria-label="Progetti realizzati">
+      <!-- PROJECTS:START (generated by build_projects.py) -->
+      <li class="pcard" style="--r:1.3333">
+        <button type="button" class="pcard-btn" data-name="Sarandrea" data-event="ev_stand" data-sector="fash"
+          data-gallery='[{&quot;s&quot;:&quot;img/after.webp&quot;,&quot;w&quot;:2000,&quot;h&quot;:1500,&quot;t&quot;:&quot;img/after-800.webp&quot;,&quot;c&quot;:&quot;g_final&quot;},{&quot;s&quot;:&quot;img/hero.webp&quot;,&quot;w&quot;:2400,&quot;h&quot;:1800,&quot;t&quot;:&quot;img/hero-800.webp&quot;,&quot;c&quot;:&quot;g_three_q&quot;},{&quot;s&quot;:&quot;img/render-front.webp&quot;,&quot;w&quot;:2000,&quot;h&quot;:1537,&quot;t&quot;:&quot;img/render-front-800.webp&quot;,&quot;c&quot;:&quot;g_render_f&quot;},{&quot;s&quot;:&quot;img/render-top.webp&quot;,&quot;w&quot;:2000,&quot;h&quot;:1537,&quot;t&quot;:&quot;img/render-top-800.webp&quot;,&quot;c&quot;:&quot;g_render_t&quot;},{&quot;s&quot;:&quot;img/plan.webp&quot;,&quot;w&quot;:2000,&quot;h&quot;:1537,&quot;t&quot;:&quot;img/plan-800.webp&quot;,&quot;c&quot;:&quot;g_plan&quot;},{&quot;s&quot;:&quot;img/before.webp&quot;,&quot;w&quot;:2000,&quot;h&quot;:1500,&quot;t&quot;:&quot;img/before-800.webp&quot;,&quot;c&quot;:&quot;g_build&quot;}]' aria-label="Apri Sarandrea, Stand espositivo">
+          <span class="pcard-media skeleton"><img src="img/after.webp" srcset="img/after-800.webp 800w, img/after-1400.webp 1400w, img/after.webp 2000w" sizes="(min-width: 60rem) 40vw, 82vw" width="2000" height="1500" alt="Stand Sarandrea, Stand espositivo" style="object-position:50% 50%" loading="lazy" decoding="async"></span>
+          <span class="pcard-cap"><strong>Sarandrea</strong><span class="pcard-count" data-n="6">6 foto</span><svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
+          <span class="pcard-meta">Fashion e lifestyle, Stand espositivo</span>
+        </button>
+      </li>
+      <li class="pcard" style="--r:0.6667">
+        <button type="button" class="pcard-btn" data-name="Bruker" data-event="Dubai" data-sector="med"
+          data-gallery='[{&quot;s&quot;:&quot;img/bruker-dubai.webp&quot;,&quot;w&quot;:1400,&quot;h&quot;:2100,&quot;t&quot;:&quot;img/bruker-dubai-700.webp&quot;}]' aria-label="Apri Bruker, Dubai">
+          <span class="pcard-media skeleton"><img src="img/bruker-dubai.webp" srcset="img/bruker-dubai-700.webp 700w, img/bruker-dubai.webp 1400w" sizes="(min-width: 60rem) 40vw, 82vw" width="1400" height="2100" alt="Stand Bruker, Dubai" style="object-position:50% 40%" loading="lazy" decoding="async"></span>
+          <span class="pcard-cap"><strong>Bruker</strong><svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
+          <span class="pcard-meta">Medicale e pharma, Dubai</span>
+        </button>
+      </li>
+      <li class="pcard" style="--r:1.0">
+        <button type="button" class="pcard-btn" data-name="Alessia &amp; Massimo" data-event="HOMI Milano" data-sector="fash"
+          data-gallery='[{&quot;s&quot;:&quot;img/alessia-massimo.webp&quot;,&quot;w&quot;:1400,&quot;h&quot;:1400,&quot;t&quot;:&quot;img/alessia-massimo-700.webp&quot;},{&quot;s&quot;:&quot;img/p-alessia-massimo-homi-3-3.webp&quot;,&quot;w&quot;:1200,&quot;h&quot;:800,&quot;t&quot;:&quot;img/p-alessia-massimo-homi-3-3-600.webp&quot;}]' aria-label="Apri Alessia &amp; Massimo, HOMI Milano">
+          <span class="pcard-media skeleton"><img src="img/alessia-massimo.webp" srcset="img/alessia-massimo-700.webp 700w, img/alessia-massimo.webp 1400w" sizes="(min-width: 60rem) 40vw, 82vw" width="1400" height="1400" alt="Stand Alessia &amp; Massimo, HOMI Milano" style="object-position:50% 50%" loading="lazy" decoding="async"></span>
+          <span class="pcard-cap"><strong>Alessia &amp; Massimo</strong><span class="pcard-count" data-n="2">2 foto</span><svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
+          <span class="pcard-meta">Fashion e lifestyle, HOMI Milano</span>
+        </button>
+      </li>
+      <li class="pcard" style="--r:1.5">
+        <button type="button" class="pcard-btn" data-name="TÜV Rheinland" data-event="EICMA" data-sector="auto"
+          data-gallery='[{&quot;s&quot;:&quot;img/p-tuv-rheinland-eicma.webp&quot;,&quot;w&quot;:1200,&quot;h&quot;:800,&quot;t&quot;:&quot;img/p-tuv-rheinland-eicma-600.webp&quot;}]' aria-label="Apri TÜV Rheinland, EICMA">
+          <span class="pcard-media skeleton"><img src="img/p-tuv-rheinland-eicma.webp" srcset="img/p-tuv-rheinland-eicma-600.webp 600w, img/p-tuv-rheinland-eicma.webp 1200w" sizes="(min-width: 60rem) 40vw, 82vw" width="1200" height="800" alt="Stand TÜV Rheinland, EICMA" style="object-position:45% 50%" loading="lazy" decoding="async"></span>
+          <span class="pcard-cap"><strong>TÜV Rheinland</strong><svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
+          <span class="pcard-meta">Automotive, EICMA</span>
+        </button>
+      </li>
+      <li class="pcard" style="--r:1.5">
+        <button type="button" class="pcard-btn" data-name="BD" data-event="ev_stand" data-sector="med"
+          data-gallery='[{&quot;s&quot;:&quot;img/p-bd-04.webp&quot;,&quot;w&quot;:1200,&quot;h&quot;:800,&quot;t&quot;:&quot;img/p-bd-04-600.webp&quot;}]' aria-label="Apri BD, Stand espositivo">
+          <span class="pcard-media skeleton"><img src="img/p-bd-04.webp" srcset="img/p-bd-04-600.webp 600w, img/p-bd-04.webp 1200w" sizes="(min-width: 60rem) 40vw, 82vw" width="1200" height="800" alt="Stand BD, Stand espositivo" style="object-position:50% 50%" loading="lazy" decoding="async"></span>
+          <span class="pcard-cap"><strong>BD</strong><svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
+          <span class="pcard-meta">Medicale e pharma, Stand espositivo</span>
+        </button>
+      </li>
+      <li class="pcard" style="--r:1.0">
+        <button type="button" class="pcard-btn" data-name="Bruker" data-event="AMCLI" data-sector="med"
+          data-gallery='[{&quot;s&quot;:&quot;img/bruker-amcli.webp&quot;,&quot;w&quot;:1400,&quot;h&quot;:1400,&quot;t&quot;:&quot;img/bruker-amcli-700.webp&quot;},{&quot;s&quot;:&quot;img/p-bruker-1-amcli.webp&quot;,&quot;w&quot;:1200,&quot;h&quot;:800,&quot;t&quot;:&quot;img/p-bruker-1-amcli-600.webp&quot;}]' aria-label="Apri Bruker, AMCLI">
+          <span class="pcard-media skeleton"><img src="img/bruker-amcli.webp" srcset="img/bruker-amcli-700.webp 700w, img/bruker-amcli.webp 1400w" sizes="(min-width: 60rem) 40vw, 82vw" width="1400" height="1400" alt="Stand Bruker, AMCLI" style="object-position:50% 50%" loading="lazy" decoding="async"></span>
+          <span class="pcard-cap"><strong>Bruker</strong><span class="pcard-count" data-n="2">2 foto</span><svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
+          <span class="pcard-meta">Medicale e pharma, AMCLI</span>
+        </button>
+      </li>
+      <li class="pcard" style="--r:2.2181">
+        <button type="button" class="pcard-btn" data-name="OMET" data-event="ev_showroom" data-sector="ind"
+          data-gallery='[{&quot;s&quot;:&quot;img/omet-showroom.webp&quot;,&quot;w&quot;:2400,&quot;h&quot;:1082,&quot;t&quot;:&quot;img/omet-showroom-800.webp&quot;}]' aria-label="Apri OMET, Showroom aziendale">
+          <span class="pcard-media skeleton"><img src="img/omet-showroom.webp" srcset="img/omet-showroom-800.webp 800w, img/omet-showroom-1200.webp 1200w, img/omet-showroom-1800.webp 1800w, img/omet-showroom.webp 2400w" sizes="(min-width: 60rem) 40vw, 82vw" width="2400" height="1082" alt="Stand OMET, Showroom aziendale" style="object-position:45% 60%" loading="lazy" decoding="async"></span>
+          <span class="pcard-cap"><strong>OMET</strong><svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
+          <span class="pcard-meta">Industria, Showroom aziendale</span>
+        </button>
+      </li>
+      <li class="pcard" style="--r:1.5">
+        <button type="button" class="pcard-btn" data-name="Qiagen" data-event="AMCLI" data-sector="med"
+          data-gallery='[{&quot;s&quot;:&quot;img/p-qiagen-amcli.webp&quot;,&quot;w&quot;:1200,&quot;h&quot;:800,&quot;t&quot;:&quot;img/p-qiagen-amcli-600.webp&quot;}]' aria-label="Apri Qiagen, AMCLI">
+          <span class="pcard-media skeleton"><img src="img/p-qiagen-amcli.webp" srcset="img/p-qiagen-amcli-600.webp 600w, img/p-qiagen-amcli.webp 1200w" sizes="(min-width: 60rem) 40vw, 82vw" width="1200" height="800" alt="Stand Qiagen, AMCLI" style="object-position:40% 50%" loading="lazy" decoding="async"></span>
+          <span class="pcard-cap"><strong>Qiagen</strong><svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
+          <span class="pcard-meta">Medicale e pharma, AMCLI</span>
+        </button>
+      </li>
+      <li class="pcard" style="--r:1.5">
+        <button type="button" class="pcard-btn" data-name="MAD Accessori" data-event="ev_stand" data-sector="auto"
+          data-gallery='[{&quot;s&quot;:&quot;img/p-mad-accessori-07-1.webp&quot;,&quot;w&quot;:1200,&quot;h&quot;:800,&quot;t&quot;:&quot;img/p-mad-accessori-07-1-600.webp&quot;}]' aria-label="Apri MAD Accessori, Stand espositivo">
+          <span class="pcard-media skeleton"><img src="img/p-mad-accessori-07-1.webp" srcset="img/p-mad-accessori-07-1-600.webp 600w, img/p-mad-accessori-07-1.webp 1200w" sizes="(min-width: 60rem) 40vw, 82vw" width="1200" height="800" alt="Stand MAD Accessori, Stand espositivo" style="object-position:50% 50%" loading="lazy" decoding="async"></span>
+          <span class="pcard-cap"><strong>MAD Accessori</strong><svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
+          <span class="pcard-meta">Automotive, Stand espositivo</span>
+        </button>
+      </li>
+      <li class="pcard" style="--r:2.1108">
+        <button type="button" class="pcard-btn" data-name="Relab e SD Biosensor" data-event="ev_stand" data-sector="med"
+          data-gallery='[{&quot;s&quot;:&quot;img/relab-sd.webp&quot;,&quot;w&quot;:1600,&quot;h&quot;:758,&quot;t&quot;:&quot;img/relab-sd-800.webp&quot;}]' aria-label="Apri Relab e SD Biosensor, Stand espositivo">
+          <span class="pcard-media skeleton"><img src="img/relab-sd.webp" srcset="img/relab-sd-800.webp 800w, img/relab-sd.webp 1600w" sizes="(min-width: 60rem) 40vw, 82vw" width="1600" height="758" alt="Stand Relab e SD Biosensor, Stand espositivo" style="object-position:50% 50%" loading="lazy" decoding="async"></span>
+          <span class="pcard-cap"><strong>Relab e SD Biosensor</strong><svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
+          <span class="pcard-meta">Medicale e pharma, Stand espositivo</span>
+        </button>
+      </li>
+      <li class="pcard" style="--r:1.5">
+        <button type="button" class="pcard-btn" data-name="ELITechGroup" data-event="ev_stand" data-sector="med"
+          data-gallery='[{&quot;s&quot;:&quot;img/p-elitech-02.webp&quot;,&quot;w&quot;:1200,&quot;h&quot;:800,&quot;t&quot;:&quot;img/p-elitech-02-600.webp&quot;}]' aria-label="Apri ELITechGroup, Stand espositivo">
+          <span class="pcard-media skeleton"><img src="img/p-elitech-02.webp" srcset="img/p-elitech-02-600.webp 600w, img/p-elitech-02.webp 1200w" sizes="(min-width: 60rem) 40vw, 82vw" width="1200" height="800" alt="Stand ELITechGroup, Stand espositivo" style="object-position:50% 50%" loading="lazy" decoding="async"></span>
+          <span class="pcard-cap"><strong>ELITechGroup</strong><svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
+          <span class="pcard-meta">Medicale e pharma, Stand espositivo</span>
+        </button>
+      </li>
+      <li class="pcard" style="--r:1.5">
+        <button type="button" class="pcard-btn" data-name="UL" data-event="ev_stand" data-sector="ind"
+          data-gallery='[{&quot;s&quot;:&quot;img/p-ul-01.webp&quot;,&quot;w&quot;:1200,&quot;h&quot;:800,&quot;t&quot;:&quot;img/p-ul-01-600.webp&quot;}]' aria-label="Apri UL, Stand espositivo">
+          <span class="pcard-media skeleton"><img src="img/p-ul-01.webp" srcset="img/p-ul-01-600.webp 600w, img/p-ul-01.webp 1200w" sizes="(min-width: 60rem) 40vw, 82vw" width="1200" height="800" alt="Stand UL, Stand espositivo" style="object-position:50% 50%" loading="lazy" decoding="async"></span>
+          <span class="pcard-cap"><strong>UL</strong><svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
+          <span class="pcard-meta">Industria, Stand espositivo</span>
+        </button>
+      </li>
+      <li class="pcard" style="--r:1.5">
+        <button type="button" class="pcard-btn" data-name="Eurospital" data-event="ev_stand" data-sector="med"
+          data-gallery='[{&quot;s&quot;:&quot;img/p-eurospital-02.webp&quot;,&quot;w&quot;:1200,&quot;h&quot;:800,&quot;t&quot;:&quot;img/p-eurospital-02-600.webp&quot;}]' aria-label="Apri Eurospital, Stand espositivo">
+          <span class="pcard-media skeleton"><img src="img/p-eurospital-02.webp" srcset="img/p-eurospital-02-600.webp 600w, img/p-eurospital-02.webp 1200w" sizes="(min-width: 60rem) 40vw, 82vw" width="1200" height="800" alt="Stand Eurospital, Stand espositivo" style="object-position:45% 50%" loading="lazy" decoding="async"></span>
+          <span class="pcard-cap"><strong>Eurospital</strong><svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
+          <span class="pcard-meta">Medicale e pharma, Stand espositivo</span>
+        </button>
+      </li>
+      <li class="pcard" style="--r:1.5">
+        <button type="button" class="pcard-btn" data-name="Southern Wind" data-event="ev_boatshow" data-sector="fash"
+          data-gallery='[{&quot;s&quot;:&quot;img/p-sothern-wind-06.webp&quot;,&quot;w&quot;:1200,&quot;h&quot;:800,&quot;t&quot;:&quot;img/p-sothern-wind-06-600.webp&quot;}]' aria-label="Apri Southern Wind, Salone nautico">
+          <span class="pcard-media skeleton"><img src="img/p-sothern-wind-06.webp" srcset="img/p-sothern-wind-06-600.webp 600w, img/p-sothern-wind-06.webp 1200w" sizes="(min-width: 60rem) 40vw, 82vw" width="1200" height="800" alt="Stand Southern Wind, Salone nautico" style="object-position:50% 50%" loading="lazy" decoding="async"></span>
+          <span class="pcard-cap"><strong>Southern Wind</strong><svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
+          <span class="pcard-meta">Fashion e lifestyle, Salone nautico</span>
+        </button>
+      </li>
+      <li class="pcard" style="--r:1.5">
+        <button type="button" class="pcard-btn" data-name="Merz" data-event="ev_stand" data-sector="med"
+          data-gallery='[{&quot;s&quot;:&quot;img/p-merz-02.webp&quot;,&quot;w&quot;:1200,&quot;h&quot;:800,&quot;t&quot;:&quot;img/p-merz-02-600.webp&quot;}]' aria-label="Apri Merz, Stand espositivo">
+          <span class="pcard-media skeleton"><img src="img/p-merz-02.webp" srcset="img/p-merz-02-600.webp 600w, img/p-merz-02.webp 1200w" sizes="(min-width: 60rem) 40vw, 82vw" width="1200" height="800" alt="Stand Merz, Stand espositivo" style="object-position:50% 50%" loading="lazy" decoding="async"></span>
+          <span class="pcard-cap"><strong>Merz</strong><svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
+          <span class="pcard-meta">Medicale e pharma, Stand espositivo</span>
+        </button>
+      </li>
+      <li class="pcard" style="--r:1.5">
+        <button type="button" class="pcard-btn" data-name="OMET" data-event="ev_stand" data-sector="ind"
+          data-gallery='[{&quot;s&quot;:&quot;img/p-omet-01.webp&quot;,&quot;w&quot;:1200,&quot;h&quot;:800,&quot;t&quot;:&quot;img/p-omet-01-600.webp&quot;}]' aria-label="Apri OMET, Stand espositivo">
+          <span class="pcard-media skeleton"><img src="img/p-omet-01.webp" srcset="img/p-omet-01-600.webp 600w, img/p-omet-01.webp 1200w" sizes="(min-width: 60rem) 40vw, 82vw" width="1200" height="800" alt="Stand OMET, Stand espositivo" style="object-position:50% 50%" loading="lazy" decoding="async"></span>
+          <span class="pcard-cap"><strong>OMET</strong><svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
+          <span class="pcard-meta">Industria, Stand espositivo</span>
+        </button>
+      </li>
+      <li class="pcard" style="--r:1.5">
+        <button type="button" class="pcard-btn" data-name="Techdow" data-event="ev_congress" data-sector="med"
+          data-gallery='[{&quot;s&quot;:&quot;img/p-techdow-congressi.webp&quot;,&quot;w&quot;:1200,&quot;h&quot;:800,&quot;t&quot;:&quot;img/p-techdow-congressi-600.webp&quot;}]' aria-label="Apri Techdow, Congresso">
+          <span class="pcard-media skeleton"><img src="img/p-techdow-congressi.webp" srcset="img/p-techdow-congressi-600.webp 600w, img/p-techdow-congressi.webp 1200w" sizes="(min-width: 60rem) 40vw, 82vw" width="1200" height="800" alt="Stand Techdow, Congresso" style="object-position:50% 50%" loading="lazy" decoding="async"></span>
+          <span class="pcard-cap"><strong>Techdow</strong><svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
+          <span class="pcard-meta">Medicale e pharma, Congresso</span>
+        </button>
+      </li>
+      <li class="pcard" style="--r:1.5">
+        <button type="button" class="pcard-btn" data-name="Golden House" data-event="ev_bookfair" data-sector="fash"
+          data-gallery='[{&quot;s&quot;:&quot;img/p-goldean-house-fiera-libro.webp&quot;,&quot;w&quot;:1200,&quot;h&quot;:800,&quot;t&quot;:&quot;img/p-goldean-house-fiera-libro-600.webp&quot;}]' aria-label="Apri Golden House, Fiera del libro">
+          <span class="pcard-media skeleton"><img src="img/p-goldean-house-fiera-libro.webp" srcset="img/p-goldean-house-fiera-libro-600.webp 600w, img/p-goldean-house-fiera-libro.webp 1200w" sizes="(min-width: 60rem) 40vw, 82vw" width="1200" height="800" alt="Stand Golden House, Fiera del libro" style="object-position:50% 50%" loading="lazy" decoding="async"></span>
+          <span class="pcard-cap"><strong>Golden House</strong><svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
+          <span class="pcard-meta">Fashion e lifestyle, Fiera del libro</span>
+        </button>
+      </li>
+      <li class="pcard" style="--r:1.5">
+        <button type="button" class="pcard-btn" data-name="TÜV Rheinland" data-event="ev_stand" data-sector="ind"
+          data-gallery='[{&quot;s&quot;:&quot;img/p-tuv-rhienland-02.webp&quot;,&quot;w&quot;:1200,&quot;h&quot;:800,&quot;t&quot;:&quot;img/p-tuv-rhienland-02-600.webp&quot;}]' aria-label="Apri TÜV Rheinland, Stand espositivo">
+          <span class="pcard-media skeleton"><img src="img/p-tuv-rhienland-02.webp" srcset="img/p-tuv-rhienland-02-600.webp 600w, img/p-tuv-rhienland-02.webp 1200w" sizes="(min-width: 60rem) 40vw, 82vw" width="1200" height="800" alt="Stand TÜV Rheinland, Stand espositivo" style="object-position:50% 50%" loading="lazy" decoding="async"></span>
+          <span class="pcard-cap"><strong>TÜV Rheinland</strong><svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
+          <span class="pcard-meta">Industria, Stand espositivo</span>
+        </button>
+      </li>
+      <li class="pcard" style="--r:1.5">
+        <button type="button" class="pcard-btn" data-name="LPM" data-event="ev_stand" data-sector="ind"
+          data-gallery='[{&quot;s&quot;:&quot;img/p-lpm-02.webp&quot;,&quot;w&quot;:1200,&quot;h&quot;:800,&quot;t&quot;:&quot;img/p-lpm-02-600.webp&quot;}]' aria-label="Apri LPM, Stand espositivo">
+          <span class="pcard-media skeleton"><img src="img/p-lpm-02.webp" srcset="img/p-lpm-02-600.webp 600w, img/p-lpm-02.webp 1200w" sizes="(min-width: 60rem) 40vw, 82vw" width="1200" height="800" alt="Stand LPM, Stand espositivo" style="object-position:40% 50%" loading="lazy" decoding="async"></span>
+          <span class="pcard-cap"><strong>LPM</strong><svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
+          <span class="pcard-meta">Industria, Stand espositivo</span>
+        </button>
+      </li>
+      <li class="pcard" style="--r:1.5">
+        <button type="button" class="pcard-btn" data-name="Alex Max" data-event="ev_stand" data-sector="fash"
+          data-gallery='[{&quot;s&quot;:&quot;img/p-alex-max-01.webp&quot;,&quot;w&quot;:1200,&quot;h&quot;:800,&quot;t&quot;:&quot;img/p-alex-max-01-600.webp&quot;}]' aria-label="Apri Alex Max, Stand espositivo">
+          <span class="pcard-media skeleton"><img src="img/p-alex-max-01.webp" srcset="img/p-alex-max-01-600.webp 600w, img/p-alex-max-01.webp 1200w" sizes="(min-width: 60rem) 40vw, 82vw" width="1200" height="800" alt="Stand Alex Max, Stand espositivo" style="object-position:50% 50%" loading="lazy" decoding="async"></span>
+          <span class="pcard-cap"><strong>Alex Max</strong><svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
+          <span class="pcard-meta">Fashion e lifestyle, Stand espositivo</span>
+        </button>
+      </li>
+      <li class="pcard" style="--r:1.5">
+        <button type="button" class="pcard-btn" data-name="Relab" data-event="ev_stand" data-sector="med"
+          data-gallery='[{&quot;s&quot;:&quot;img/p-relab-03.webp&quot;,&quot;w&quot;:1200,&quot;h&quot;:800,&quot;t&quot;:&quot;img/p-relab-03-600.webp&quot;}]' aria-label="Apri Relab, Stand espositivo">
+          <span class="pcard-media skeleton"><img src="img/p-relab-03.webp" srcset="img/p-relab-03-600.webp 600w, img/p-relab-03.webp 1200w" sizes="(min-width: 60rem) 40vw, 82vw" width="1200" height="800" alt="Stand Relab, Stand espositivo" style="object-position:50% 50%" loading="lazy" decoding="async"></span>
+          <span class="pcard-cap"><strong>Relab</strong><svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
+          <span class="pcard-meta">Medicale e pharma, Stand espositivo</span>
+        </button>
+      </li>
+      <li class="pcard" style="--r:1.5">
+        <button type="button" class="pcard-btn" data-name="Trust" data-event="ev_stand" data-sector="ind"
+          data-gallery='[{&quot;s&quot;:&quot;img/p-trust-02.webp&quot;,&quot;w&quot;:1200,&quot;h&quot;:800,&quot;t&quot;:&quot;img/p-trust-02-600.webp&quot;}]' aria-label="Apri Trust, Stand espositivo">
+          <span class="pcard-media skeleton"><img src="img/p-trust-02.webp" srcset="img/p-trust-02-600.webp 600w, img/p-trust-02.webp 1200w" sizes="(min-width: 60rem) 40vw, 82vw" width="1200" height="800" alt="Stand Trust, Stand espositivo" style="object-position:50% 50%" loading="lazy" decoding="async"></span>
+          <span class="pcard-cap"><strong>Trust</strong><svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
+          <span class="pcard-meta">Industria, Stand espositivo</span>
+        </button>
+      </li>
+      <!-- PROJECTS:END -->
+      </ul>
+    </div>
+    <div class="container projects-foot">
+      <div class="track-bar" aria-hidden="true"><span></span></div>
+      <p class="t-small projects-hint" data-i="p_hint">Scorri o trascina verso destra per vederli tutti</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES (bento) ================= -->
+<section class="section section--sunken services" id="servizi" aria-labelledby="services-title">
+  <div class="container">
+    <div class="section-head">
+      <h2 id="services-title" class="t-h2" data-i="sv_title">Tre modi di lavorare con noi</h2>
+    </div>
+    <!-- Each row's columns grow in proportion to its photos' aspect ratios,
+         so every photo keeps its real shape and the photos in a row share one height. -->
+    <div class="bento">
+      <div class="bento-row">
+        <article class="card card--interactive bento-card" style="--ar:1.301" data-reveal>
+          <div class="card-media skeleton"><img src="img/render-top.webp" srcset="img/render-top-800.webp 800w, img/render-top-1400.webp 1400w, img/render-top.webp 2000w" sizes="(min-width: 48rem) 45vw, 100vw" data-ialt="sv1_alt" alt="Render dall'alto di uno stand su misura" width="2000" height="1537" loading="lazy" decoding="async"></div>
+          <div class="card-body"><h3 class="t-h3" data-i="sv1_t">Stand su misura</h3><p class="t-body" data-i="sv1_d">Progetto esclusivo, disegnato sul tuo marchio e sui tuoi prodotti. Ideale per le fiere più importanti dell'anno.</p></div>
+        </article>
+        <article class="card card--interactive bento-card" style="--ar:1.5;--i:1" data-reveal>
+          <div class="card-media skeleton"><img src="img/p-qiagen-amcli.webp" srcset="img/p-qiagen-amcli-600.webp 600w, img/p-qiagen-amcli.webp 1200w" sizes="(min-width: 48rem) 45vw, 100vw" data-ialt="sv2_alt" alt="Stand Qiagen al congresso AMCLI" width="1200" height="800" loading="lazy" decoding="async"></div>
+          <div class="card-body"><h3 class="t-h3" data-i="sv2_t">Noleggio chiavi in mano</h3><p class="t-body" data-i="sv2_d">Strutture e arredi a noleggio, personalizzati con le tue grafiche. Tempi rapidi e costi contenuti, stessa cura nel risultato.</p></div>
+        </article>
+      </div>
+      <div class="bento-row">
+        <article class="card card--interactive bento-card" style="--ar:2.217" data-reveal>
+          <div class="card-media skeleton"><img src="img/omet-showroom.webp" srcset="img/omet-showroom-800.webp 800w, img/omet-showroom-1200.webp 1200w, img/omet-showroom-1800.webp 1800w, img/omet-showroom.webp 2400w" sizes="(min-width: 48rem) 55vw, 100vw" data-ialt="sv3_alt" alt="Showroom aziendale OMET" width="2400" height="1082" loading="lazy" decoding="async"></div>
+          <div class="card-body"><h3 class="t-h3" data-i="sv3_t">Showroom e spazi corporate</h3><p class="t-body" data-i="sv3_d">Lo stesso metodo delle fiere applicato a showroom, open house ed eventi aziendali che restano in piedi più a lungo.</p></div>
+        </article>
+        <div class="card included" style="--ar:1.55;--i:1" data-reveal>
+          <h3 class="t-h3" data-i="inc_title">Tutto incluso, un solo referente</h3>
+          <ul class="checklist" role="list">
+            <li><svg class="icon icon-sm"><use href="#i-check"/></svg><span data-i="inc1">Progettazione e render 3D</span></li>
+            <li><svg class="icon icon-sm"><use href="#i-check"/></svg><span data-i="inc2">Strutture, pedane e falegnameria</span></li>
+            <li><svg class="icon icon-sm"><use href="#i-check"/></svg><span data-i="inc3">Grafica e stampa di grande formato</span></li>
+            <li><svg class="icon icon-sm"><use href="#i-check"/></svg><span data-i="inc4">Illuminazione e LEDwall</span></li>
+            <li><svg class="icon icon-sm"><use href="#i-check"/></svg><span data-i="inc5">Arredi e reception su misura</span></li>
+            <li><svg class="icon icon-sm"><use href="#i-check"/></svg><span data-i="inc6">Trasporto, montaggio e smontaggio</span></li>
+            <li><svg class="icon icon-sm"><use href="#i-check"/></svg><span data-i="inc7">Pratiche tecniche con l'ente fiera</span></li>
+            <li><svg class="icon icon-sm"><use href="#i-check"/></svg><span data-i="inc8">Assistenza durante la manifestazione</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STUDIO ================= -->
+<section class="section studio" id="studio" aria-labelledby="studio-title">
+  <div class="container studio-grid">
+    <div class="studio-text" data-reveal>
+      <h2 id="studio-title" class="t-h2" data-i="st_title">Un'azienda giovane con vent'anni di fiere alle spalle</h2>
+      <p class="t-body" data-i="st_p1">Studio013 nasce dall'esperienza del suo team nel mondo degli allestimenti fieristici e degli eventi. Lavoriamo con aziende medicali, industriali, automotive e del lusso, in Italia e all'estero.</p>
+      <p class="t-body" data-i="st_p2">Il nostro metodo è semplice: efficienza e professionalità. Un progetto chiaro, un preventivo trasparente e una squadra che il giorno dell'apertura è ancora lì con te.</p>
+      <a class="btn btn--secondary btn--lg" href="#preventivo" data-i="st_cta">Richiedi un sopralluogo o una call</a>
+    </div>
+    <figure class="studio-figure" data-reveal style="--i:1">
+      <div class="studio-img skeleton"><img src="img/bruker-amcli.webp" srcset="img/bruker-amcli-700.webp 700w, img/bruker-amcli.webp 1400w" sizes="(min-width: 64rem) 40vw, 100vw" data-ialt="st_alt" alt="Stand Bruker al congresso AMCLI" width="1400" height="1400" loading="lazy" decoding="async"></div>
+      <figcaption class="badge badge--glass studio-badge"><svg class="icon icon-sm"><use href="#i-pin"/></svg>Vittuone (MI)</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section section--sunken faq" id="domande" aria-labelledby="faq-title">
+  <div class="container faq-grid">
+    <div class="faq-intro" data-reveal>
+      <h2 id="faq-title" class="t-h2" data-i="faq_title">Domande frequenti</h2>
+      <p class="t-lead" data-i="faq_lead">Quello che ci chiedono più spesso prima di iniziare un progetto.</p>
+      <a class="btn btn--secondary" href="#preventivo"><span data-i="faq_cta">Fai la tua domanda</span><svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="faq-list" data-reveal style="--i:1">
+        <details class="faq-item" name="faq" open>
+          <summary><span data-i="faq_q1">Quanto tempo prima della fiera conviene contattarvi?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-a"><p data-i="faq_a1">Prima ci sentiamo, più margine c'è per progetto, render e produzione. Per uno stand su misura conviene muoversi con qualche mese di anticipo; il noleggio chiavi in mano richiede tempi più brevi. Scrivici la data della fiera e ti diciamo subito come organizzarci.</p></div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary><span data-i="faq_q2">Posso vedere lo stand prima che venga costruito?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-a"><p data-i="faq_a2">Sì. Prima della produzione ricevi la pianta e il render 3D fotorealistico: controlli spazi, materiali, grafiche e luci, e chiedi le modifiche quando costano ancora poco.</p></div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary><span data-i="faq_q3">Cosa comprende il preventivo?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-a"><p data-i="faq_a3">Progettazione e render, strutture e falegnameria, grafica e stampa, illuminazione, arredi, trasporto, montaggio e smontaggio, pratiche con l'ente fiera e assistenza durante la manifestazione. Ogni voce è indicata, così sai esattamente cosa stai pagando.</p></div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary><span data-i="faq_q4">Stand su misura o noleggio: cosa conviene?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-a"><p data-i="faq_a4">Il su misura è pensato per le fiere più importanti, quando lo stand deve raccontare il tuo marchio in modo unico. Il noleggio usa strutture e arredi già pronti, personalizzati con le tue grafiche: costa meno e richiede meno tempo. Ti aiutiamo a scegliere in base a budget, metri quadri e obiettivi.</p></div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary><span data-i="faq_q5">Lavorate anche fuori dall'Italia?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-a"><p data-i="faq_a5">Sì. La sede è a Vittuone, a pochi chilometri da Fiera Milano Rho, e realizziamo stand in Italia e all'estero: tra i nostri progetti c'è anche uno stand a Dubai.</p></div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary><span data-i="faq_q6">Chi si occupa delle pratiche con l'ente fiera?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-a"><p data-i="faq_a6">Ce ne occupiamo noi: documentazione tecnica, regolamento del quartiere fieristico e scadenze. Tu pensi ai tuoi clienti, noi a tutto il resto.</p></div>
+        </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= QUOTE ================= -->
+<section class="section section--dark quote" id="preventivo" aria-labelledby="quote-title">
+  <div class="container quote-grid">
+    <div class="quote-intro">
+      <h2 id="quote-title" class="t-h2" data-i="q_title">Raccontaci la tua prossima fiera</h2>
+      <p class="t-lead" data-i="q_lead">Ti rispondiamo entro un giorno lavorativo con le prime idee e una stima dei costi. Preferisci parlarne a voce? Chiamaci.</p>
+      <ul class="contact-list" role="list">
+        <li><a href="tel:+393921138600"><span class="contact-icon"><svg class="icon"><use href="#i-phone"/></svg></span><span><small data-i="c_tel">Telefono</small>+39 392 113 8600</span><svg class="icon icon-sm contact-go"><use href="#i-arrow-ur"/></svg></a></li>
+        <li><a href="tel:+393474152193"><span class="contact-icon"><svg class="icon"><use href="#i-phone"/></svg></span><span><small data-i="c_tel">Telefono</small>+39 347 415 2193</span><svg class="icon icon-sm contact-go"><use href="#i-arrow-ur"/></svg></a></li>
+        <li><a href="mailto:info@studio013.it"><span class="contact-icon"><svg class="icon"><use href="#i-mail"/></svg></span><span><small>Email</small>info@studio013.it</span><svg class="icon icon-sm contact-go"><use href="#i-arrow-ur"/></svg></a></li>
+        <li><a href="https://wa.me/393921138600"><span class="contact-icon"><svg class="icon"><use href="#i-chat"/></svg></span><span><small>WhatsApp</small><span data-i="c_wa">Scrivici su WhatsApp</span></span><svg class="icon icon-sm contact-go"><use href="#i-arrow-ur"/></svg></a></li>
+      </ul>
+    </div>
+
+    <form class="form card" id="form" novalidate>
+      <fieldset class="form-group">
+        <legend data-i="q_type">Che tipo di stand ti serve?</legend>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="tipo" value="t1" checked><span><svg class="icon icon-sm"><use href="#i-check"/></svg><span data-i="q_t1">Stand su misura</span></span></label>
+          <label class="choice"><input type="radio" name="tipo" value="t2"><span><svg class="icon icon-sm"><use href="#i-check"/></svg><span data-i="q_t2">Noleggio chiavi in mano</span></span></label>
+          <label class="choice"><input type="radio" name="tipo" value="t3"><span><svg class="icon icon-sm"><use href="#i-check"/></svg><span data-i="q_t3">Showroom o evento</span></span></label>
+        </div>
+      </fieldset>
+      <fieldset class="form-group">
+        <legend data-i="q_size">Superficie indicativa</legend>
+        <div class="choices choices--4">
+          <label class="choice"><input type="radio" name="mq" value="m1"><span><svg class="icon icon-sm"><use href="#i-check"/></svg><span data-i="q_m1">Fino a 16 m²</span></span></label>
+          <label class="choice"><input type="radio" name="mq" value="m2" checked><span><svg class="icon icon-sm"><use href="#i-check"/></svg><span>16–36 m²</span></span></label>
+          <label class="choice"><input type="radio" name="mq" value="m3"><span><svg class="icon icon-sm"><use href="#i-check"/></svg><span>36–80 m²</span></span></label>
+          <label class="choice"><input type="radio" name="mq" value="m4"><span><svg class="icon icon-sm"><use href="#i-check"/></svg><span data-i="q_m4">Oltre 80 m²</span></span></label>
+        </div>
+      </fieldset>
+      <div class="fields">
+        <div class="field"><label for="f-nome"><span data-i="q_name">Nome e cognome</span> <i>*</i></label><input id="f-nome" name="nome" autocomplete="name" required></div>
+        <div class="field"><label for="f-azienda"><span data-i="q_company">Azienda</span> <i>*</i></label><input id="f-azienda" name="azienda" autocomplete="organization" required></div>
+        <div class="field"><label for="f-email">Email <i>*</i></label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required></div>
+        <div class="field"><label for="f-tel" data-i="c_tel">Telefono</label><input id="f-tel" name="telefono" type="tel" autocomplete="tel" inputmode="tel"></div>
+        <div class="field field--wide"><label for="f-fiera" data-i="q_fair">Fiera e data</label><input id="f-fiera" name="fiera" data-ip="q_fair_ph" placeholder="Es. Cosmoprof, marzo"></div>
+        <div class="field field--wide"><label for="f-msg" data-i="q_msg">Cosa vuoi ottenere dalla fiera?</label><textarea id="f-msg" name="messaggio" rows="3" data-ip="q_msg_ph" placeholder="Prodotti da esporre, budget indicativo, idee..."></textarea></div>
+      </div>
+      <label class="consent"><input type="checkbox" name="privacy" id="f-privacy" required><span class="consent-box"><svg class="icon icon-sm"><use href="#i-check"/></svg></span><span data-ih="q_privacy">Ho letto l'<a href="https://studio013.it/it/privacy-policy/">informativa privacy</a> e acconsento al trattamento dei dati per ricevere il preventivo. <i>*</i></span></label>
+      <p class="form-error" id="form-error" role="alert" hidden></p>
+      <button class="btn btn--primary btn--lg btn--block" type="submit"><span data-i="q_send">Invia la richiesta</span><svg class="icon icon-sm"><use href="#i-arrow"/></svg></button>
+      <div class="form-done" id="form-done" hidden tabindex="-1">
+        <span class="done-icon"><svg class="icon"><use href="#i-check"/></svg></span>
+        <h3 class="t-h3" data-i="q_done_t">Richiesta pronta</h3>
+        <p class="t-body" data-ih="q_done_d">Abbiamo aperto la tua app di posta con la richiesta già compilata per <strong>info@studio013.it</strong>: premi Invia per completare. Se non si è aperta, scrivici direttamente all'indirizzo qui sopra.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <img src="img/logo-light.svg" alt="Studio013" width="64" height="64" loading="lazy">
+      <p data-i="ft_tag">Stand fieristici chiavi in mano, dal progetto al montaggio.</p>
+    </div>
+    <nav aria-labelledby="ft-nav">
+      <h3 id="ft-nav" data-i="ft_nav">Naviga</h3>
+      <ul role="list" class="footer-links">
+        <li><a href="#metodo" data-i="nav_method">Metodo</a></li>
+        <li><a href="#progetti" data-i="nav_projects">Progetti</a></li>
+        <li><a href="#servizi" data-i="nav_services">Servizi</a></li>
+        <li><a href="#studio" data-i="nav_studio">Studio</a></li>
+        <li><a href="#domande" data-i="nav_faq">Domande frequenti</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h3 data-i="ft_office">Sede</h3>
+      <p>Via Giuseppe di Vittorio 5<br>20009 Vittuone (MI), <span data-i="ft_italy">Italia</span></p>
+    </div>
+    <div>
+      <h3 data-i="ft_contacts">Contatti</h3>
+      <ul role="list" class="footer-links">
+        <li><a href="tel:+393921138600">+39 392 113 8600</a></li>
+        <li><a href="tel:+393474152193">+39 347 415 2193</a></li>
+        <li><a href="mailto:info@studio013.it">info@studio013.it</a></li>
+        <li><a href="mailto:blaskovic@studio013.it">blaskovic@studio013.it</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p><span>© 2026 Studio013</span><span class="dot" aria-hidden="true"></span><span><span data-i="ft_vat">P.IVA</span> 08149930961</span><span class="dot" aria-hidden="true"></span><a href="https://studio013.it/it/privacy-policy/" data-i="ft_privacy">Privacy e cookie policy</a></p>
+    <div class="footer-end">
+      <div class="seg seg--footer" role="group" aria-label="Lingua / Language / Jezik">
+        <button type="button" data-lang="it" aria-pressed="true" lang="it" title="Italiano">IT</button>
+        <button type="button" data-lang="en" aria-pressed="false" lang="en" title="English">EN</button>
+        <button type="button" data-lang="hr" aria-pressed="false" lang="hr" title="Hrvatski">HR</button>
+      </div>
+      <a class="footer-top" href="#top"><span data-i="ft_top">Torna su</span><svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= MOBILE: thumb dock + bottom sheet ================= -->
+<nav class="dock" aria-label="Azioni rapide">
+  <button type="button" class="dock-btn" id="dock-menu" aria-controls="sheet" aria-expanded="false"><svg class="icon"><use href="#i-menu"/></svg><span data-i="dock_menu">Menu</span></button>
+  <a class="dock-btn" href="tel:+393921138600"><svg class="icon"><use href="#i-phone"/></svg><span data-i="mb_call">Chiama</span></a>
+  <a class="btn btn--primary dock-cta" href="#preventivo"><span data-i="nav_quote">Preventivo</span><svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
+</nav>
+
+<div class="sheet" id="sheet" hidden>
+  <div class="sheet-backdrop" data-sheet-close></div>
+  <div class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+    <div class="sheet-grip" aria-hidden="true"><span></span></div>
+    <div class="sheet-head">
+      <p class="t-small" id="sheet-title" data-i="sheet_title">Navigazione</p>
+      <button type="button" class="icon-btn" data-sheet-close data-ia="menu_close" aria-label="Chiudi il menu"><svg class="icon"><use href="#i-close"/></svg></button>
+    </div>
+    <nav class="sheet-nav" aria-label="Menu mobile">
+      <a href="#metodo"><span data-i="nav_method">Metodo</span><svg class="icon"><use href="#i-chev-r"/></svg></a>
+      <a href="#progetti"><span data-i="nav_projects">Progetti</span><svg class="icon"><use href="#i-chev-r"/></svg></a>
+      <a href="#servizi"><span data-i="nav_services">Servizi</span><svg class="icon"><use href="#i-chev-r"/></svg></a>
+      <a href="#studio"><span data-i="nav_studio">Studio</span><svg class="icon"><use href="#i-chev-r"/></svg></a>
+      <a href="#domande"><span data-i="nav_faq">Domande frequenti</span><svg class="icon"><use href="#i-chev-r"/></svg></a>
+      <a href="#preventivo"><span data-i="nav_quote">Preventivo</span><svg class="icon"><use href="#i-chev-r"/></svg></a>
+    </nav>
+    <div class="seg seg--lg" role="group" aria-label="Lingua / Language / Jezik">
+      <button type="button" data-lang="it" aria-pressed="true" lang="it">Italiano</button>
+      <button type="button" data-lang="en" aria-pressed="false" lang="en">English</button>
+      <button type="button" data-lang="hr" aria-pressed="false" lang="hr">Hrvatski</button>
+    </div>
+    <div class="sheet-contacts">
+      <a class="btn btn--secondary" href="mailto:info@studio013.it"><svg class="icon icon-sm"><use href="#i-mail"/></svg>Email</a>
+      <a class="btn btn--secondary" href="https://wa.me/393921138600"><svg class="icon icon-sm"><use href="#i-chat"/></svg>WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<dialog class="lb" id="lb" data-ia="lb_label" aria-label="Galleria progetti">
+  <div class="lb-top">
+    <p class="lb-count" aria-live="polite"><span id="lb-pos">1</span><span class="sep">/</span><span id="lb-len">1</span></p>
+    <div class="lb-tools">
+      <button class="icon-btn icon-btn--glass lb-zoom" data-lb="zoom" data-ia="lb_zoom" aria-label="Ingrandisci" aria-pressed="false"><svg class="icon"><use href="#i-zoom-in"/></svg></button>
+      <button class="icon-btn icon-btn--glass" data-lb="close" data-ia="lb_close" aria-label="Chiudi"><svg class="icon"><use href="#i-close"/></svg></button>
+    </div>
+  </div>
+  <button class="icon-btn icon-btn--glass lb-prev" data-lb="prev" data-ia="lb_prev" aria-label="Foto precedente"><svg class="icon"><use href="#i-chev-l"/></svg></button>
+  <figure class="lb-figure">
+    <div class="lb-stage"><div class="lb-media skeleton" id="lb-media"><img id="lb-img" alt="" draggable="false"></div></div>
+    <figcaption class="lb-cap"><strong id="lb-title"></strong><span id="lb-meta" class="badge"></span><span id="lb-sub" class="lb-sub"></span></figcaption>
+    <div class="lb-thumbs" id="lb-thumbs" role="group" data-ia="lb_thumbs" aria-label="Foto di questo stand"></div>
+  </figure>
+  <button class="icon-btn icon-btn--glass lb-next" data-lb="next" data-ia="lb_next" aria-label="Foto successiva"><svg class="icon"><use href="#i-chev-r"/></svg></button>
+</dialog>
+
+<script src="js/gsap.min.js" defer></script>
+<script src="js/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
